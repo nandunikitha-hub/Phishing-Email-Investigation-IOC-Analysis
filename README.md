@@ -35,7 +35,7 @@ This project demonstrates a phishing email investigation workflow, including ema
 ## Key Findings
 
 - The sender domain did not match the displayed OKX Extension identity.
-- SPF and DMARC authentication results were absent, and DKIM failed.
+- No SPF or DMARC result was reported, and DKIM authentication failed.
 - The email contained a URL with Cyrillic lookalike characters.
 - VirusTotal reported no vendor detections for the analysed indicators at the time of analysis.
 - URLScan observed a redirect from the submitted URL to a Google consent page.
