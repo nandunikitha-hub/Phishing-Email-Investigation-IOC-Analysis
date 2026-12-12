@@ -1,25 +1,29 @@
 # Phishing Email Investigation and IOC Analysis
 
 ## Project Overview
+
 This project demonstrates a phishing email investigation workflow, including email header analysis, IOC extraction, reputation checks, URL analysis, attachment inspection, and MITRE ATT&CK mapping.
 
 ## Objectives
+
 - Examine email sender details and headers.
-- Identify suspicious indicators of compromise (IOCs).
+- Identify suspicious Indicators of Compromise (IOCs).
 - Analyse IP addresses, domains, and URLs using VirusTotal.
 - Investigate URL behaviour using URLScan.
 - Inspect email attachments and MIME structure.
 - Map suspected phishing activity to MITRE ATT&CK.
 
 ## Tools Used
-- Email client / text editor
+
+- Email client / Text Editor
 - VirusTotal
-- URLScan
+- URLScan.io
 - MITRE ATT&CK Framework
 - GitHub
 
 ## Investigation Activities
-1. Collected a sample phishing email in `.eml` format.
+
+1. Collected a phishing email sample in `.eml` format.
 2. Analysed sender information and email headers.
 3. Extracted suspicious IP addresses, domains, and URLs.
 4. Checked IOC reputation using VirusTotal.
@@ -29,6 +33,7 @@ This project demonstrates a phishing email investigation workflow, including ema
 8. Prepared a final incident investigation report.
 
 ## Key Findings
+
 - The sender domain did not match the displayed OKX Extension identity.
 - SPF and DMARC authentication results were absent, and DKIM failed.
 - The email contained a URL with Cyrillic lookalike characters.
@@ -38,10 +43,24 @@ This project demonstrates a phishing email investigation workflow, including ema
 - No evidence of recipient interaction or confirmed compromise was established.
 
 ## MITRE ATT&CK Mapping
-- T1566.002 – Spearphishing Link (suspected technique).
+
+- **Technique:** T1566.002 – Spearphishing Link
+- **Tactic:** Initial Access
+- **Classification:** Suspected technique based on available email evidence.
 
 ## Project Structure
-Investigation evidence and reports are organised into folders covering email samples, header analysis, IOC extraction, VirusTotal, URLScan, attachment analysis, MITRE ATT&CK mapping, incident reporting, and screenshots.
+
+The repository contains investigation reports and supporting evidence organised into the following folders:
+
+- `Email_Samples` – Original email sample.
+- `Email_Header_Analysis` – Email header investigation.
+- `IOC_Extraction` – Extracted indicators and VirusTotal results.
+- `URLScan_Analysis` – URLScan investigation results.
+- `Attachment_Analysis` – Attachment and MIME inspection.
+- `MITRE_ATTACK_Mapping` – MITRE ATT&CK technique mapping.
+- `Incident_Report` – Final incident investigation report.
+- `Screenshots` – Supporting investigation screenshots.
 
 ## Disclaimer
+
 This project is for educational and defensive cybersecurity purposes only. Suspicious URLs and indicators are documented for analysis and should not be opened directly. Reputation results reflect the time of analysis and do not establish that an indicator is safe or malicious.
